@@ -121,6 +121,8 @@ export PATH=/opt/jdk23/bin:$PATH
 
 alias ls="ls --color=auto -l"
 alias "glog"="git log --oneline"
+alias "cls"="clear"
+alias "h"="cd ~"
 
 bind 'set show-all-if-ambiguous on'
 bind 'TAB:menu-complete'
